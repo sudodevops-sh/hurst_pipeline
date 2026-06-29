@@ -14,6 +14,7 @@ from dataclasses import dataclass
 from enum import Enum
 
 
+
 class CrashState(Enum):
     SAFE = "safe"
     BUILDING = "trend_building"

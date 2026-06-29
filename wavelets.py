@@ -18,6 +18,7 @@ import pywt
 from typing import Tuple
 
 
+
 def cascade_denoise(
     signal: np.ndarray,
     wavelet: str = "sym8",

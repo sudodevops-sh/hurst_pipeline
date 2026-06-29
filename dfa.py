@@ -20,6 +20,7 @@ from typing import Tuple
 from numpy.polynomial import polynomial as P
 
 
+
 def dfa(
     series: np.ndarray,
     min_window: int = 4,
